@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="120" viewBox="0 0 900 120">
+  <style>
+    .q{font:italic 400 22px Georgia,'Times New Roman',serif;fill:#0B2545}
+    .by{font:600 14px 'Segoe UI',Helvetica,Arial,sans-serif;fill:#1F6FEB;letter-spacing:1px}
+    .mark{font:700 90px Georgia,serif;fill:#1F6FEB;opacity:.25}
+    .fade{opacity:0;animation:in 1.2s ease-out .2s forwards}
+    @keyframes in{to{opacity:1}}
+  </style>
+  <rect width="900" height="120" rx="14" fill="#EAF2FF"/>
+  <rect width="6" height="120" rx="3" fill="#1F6FEB"/>
+  <text x="28" y="82" class="mark">“</text>
+  <g class="fade">
+    <text x="90" y="56" class="q">Ask the second question. That’s usually where the real answer is.</text>
+    <text x="90" y="88" class="by">— PRISHA METANGALE</text>
+  </g>
+</svg>
