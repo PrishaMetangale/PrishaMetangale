@@ -9,7 +9,7 @@
 </p>
 
 <p align="center">
-  <img src="assets/quote.svg" alt="Ask the second question. That's usually where the real answer is." width="100%">
+  <img src="assets/quote.svg" alt="Far better an approximate answer to the right question … than an exact answer to the wrong question. (John W. Tukey, 1962)" width="100%">
 </p>
 
 ### 👋 Hi, I'm Prisha
